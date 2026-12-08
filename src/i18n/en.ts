@@ -1384,6 +1384,8 @@ export const en = {
     feedback: 'A bug, an idea, an ending you cannot find?',
     feedbackLink: 'Tell us on GitHub',
     source: 'Source code',
+    donate: 'Support the game',
+    donateHint: 'A small tip on Ko-fi, no obligation: nothing is unlocked in exchange',
   },
 
   /** Partie classée et classement du jour (chap. 1 et 7) */

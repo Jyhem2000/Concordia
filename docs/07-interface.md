@@ -162,7 +162,7 @@ Un écran à part, ouvert par le bouton **Classement** de l'accueil, que **Accue
 * **Les fins :** les fins à accomplir, de la plus prestigieuse au Survivant, chacune avec une phrase d'accroche ; celles déjà atteintes portent un trophée, les autres un cadenas. Sur téléphone, où l'accroche passe sous le nom, un filet sépare les fins.
 * **Espacement :** le même écart entre tous les blocs de l'accueil, qu'ils soient côte à côte ou l'un sous l'autre.
 * **Carrière,** une fois une partie terminée.
-* **Pied de page :** une ligne discrète invite à signaler un bug ou une idée, avec deux liens qui s'ouvrent dans un nouvel onglet : les tickets du dépôt GitHub et le code source.
+* **Pied de page :** une ligne discrète invite à signaler un bug ou une idée, avec trois liens qui s'ouvrent dans un nouvel onglet : les tickets du dépôt GitHub, le code source et une page de dons (Ko-fi, sans contrepartie : rien n'est débloqué).
 * **Mise en forme :** comme le manuel (voir *Manuel en jeu*).
 
 ### Écran de fin

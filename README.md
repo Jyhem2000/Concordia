@@ -26,6 +26,8 @@ Le jeu est en français et en anglais, sur téléphone comme sur ordinateur, san
 
 Un bug, une idée ? [Ouvre un ticket](https://github.com/Jyhem2000/Concordia/issues).
 
+Le jeu est gratuit. S'il t'a plu, tu peux laisser un don sur [Ko-fi](https://ko-fi.com/jyhem) : rien n'est débloqué en échange.
+
 ## Lancer le jeu en local
 
 Il faut [Node.js](https://nodejs.org/) 26 (version fixée dans `.node-version`).
